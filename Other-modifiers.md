@@ -2,7 +2,7 @@
 
 | Modifiers  | `readonly` | `sealed` | `static` |
 | ---------- | :--------: | :------: | :------: |
-| `readonly` | ~~N/A~~    | ❌      | ❌       |
+| `readonly` | ~~N/A~~    | ✔️      | ❌       |
 | `sealed`   | ✔️         | ~~N/A~~ | ✔️       |
 | `static`   | ✔️         | ✔️      | ~~N/A~~  |
 
