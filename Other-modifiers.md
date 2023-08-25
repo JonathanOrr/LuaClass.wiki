@@ -2,7 +2,7 @@
 
 | Modifiers  | `readonly` (field only) | `sealed` (method only) | `static` |
 | ---------- | :---------------------: | :--------------------: | :------: |
-| `readonly` | ~~N/A~~                 | ❌                     | ❌       |
+| `readonly` | ~~N/A~~                 | ❌                     | ✔️       |
 | `sealed`   | ❌                      | ~~N/A~~                | ✔️       |
 | `static`   | ✔️                      | ✔️                    | ~~N/A~~  |
 
